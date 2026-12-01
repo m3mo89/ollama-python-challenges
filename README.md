@@ -69,3 +69,6 @@ R10 compara ambos modelos con y sin filtro (60 consultas). Es un control del fil
 
 ## Referencias
 https://github.com/ollama/ollama-python ; https://docs.ollama.com/api ; https://docs.ollama.com/capabilities/tool-calling ; https://cookbook.chromadb.dev/core/collections/
+
+## Diagnóstico de integración (revisión del clasificador)
+Las pruebas `test_connection`, `test_structured_output` y `test_local` distinguen conectividad, esquema y exactitud semántica. `test_local` utiliza el mismo clasificador que R7 y R12; conserva la categoría esperada `tramite` para «Solicito constancia». Se mejoraron las definiciones de categorías sin reglas de sustitución ni ejemplos en el modo zero-shot. La corrección semántica con modelos reales sigue pendiente de validación. Ejecuta `TEST_OLLAMA=1 python -m pytest tests/test_integration.py -v` y vuelve a ejecutar R7 para medir el efecto del cambio. Conserva los resultados previos como línea base; no compares como si fueran el mismo prompt. El reporte PDF incluido corresponde a la revisión previa; esta nota documenta la modificación posterior.
