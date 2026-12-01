@@ -1,0 +1,11 @@
+modelo,texto,idioma,respuesta,error,calidad,formato
+llama3.2,"Buenos días, ¿cómo estás?",inglés,"I'm doing well, thank you for asking. How can I assist you today?",,,
+llama3.2,I missed the bus yesterday.,español,Me equivoqué el autobús ayer.,,,
+llama3.2,La biblioteca cierra a las ocho.,inglés,The library closes at eight.,,,
+llama3.2,It's raining cats and dogs.,español,Está lloviendo perros y gatos.,,,
+llama3.2,Je voudrais un café.,español,Quiero un café.,,,
+qwen2.5:3b,"Buenos días, ¿cómo estás?",inglés,"Good morning, how are you?",,,
+qwen2.5:3b,I missed the bus yesterday.,español,Fui a la bus yesterday.,,,
+qwen2.5:3b,La biblioteca cierra a las ocho.,inglés,The library closes at 8.,,,
+qwen2.5:3b,It's raining cats and dogs.,español,Está lloviendo a cántaros.,,,
+qwen2.5:3b,Je voudrais un café.,español,Querría un café.,,,

@@ -1,0 +1,65 @@
+modelo,pregunta,respuesta,segundos,correcta,referencia,error
+llama3.2,¿Cuánto es 17 × 23?,"¡Hola!
+
+Para calcular el producto de 17 y 23, podemos multiplicar los números:
+
+17 × 20 = 340
+17 × 3 = 51
+
+Sumando los resultados, obtenemos:
+
+340 + 51 = 391
+
+Entonces, el resultado de 17 × 23 es 391.",2.165003957998124,,391,
+llama3.2,¿Cuánto es 144 / 12?,"¡Hola!
+
+Para resolver este problema, simplemente necesitamos dividir 144 entre 12.
+
+144 ÷ 12 = 12
+
+Entonces, la respuesta es 12.",0.7278837089979788,,12,
+llama3.2,¿Cuál es la capital de Japón?,La capital de Japón es Tokio.,0.21734283400292043,,Tokio,
+llama3.2,¿Qué planeta es conocido como el planeta rojo?,"El planeta conocido como el ""Planeta Rojo"" es Marte. Este nombre se debe a la coloración roja que presenta la superficie del planeta debido a la presencia de óxidos de hierro y otros minerales en su suelo. La coloración roja es más visible en la parte superior de la atmósfera de Marte, lo que hace que el planeta aparezca con un tono rojizo o anaranjado en las imágenes tomadas desde la Tierra.
+
+Es importante destacar que la coloración roja de Marte no es solo debido a la presencia de óxidos de hierro, sino que también se debe a la falta de atmósfera y la presencia de polvo y partículas en la superficie del planeta. Estos factores contribuyen a la coloración roja y anaranjada que caracteriza a Marte.
+
+En resumen, Marte es el planeta conocido como el ""Planeta Rojo"" debido a su coloración rojiza y anaranjada en la superficie y la atmósfera.",4.1857933749997756,,Marte,
+llama3.2,¿Qué significa 'ahorita' en México?,"En México, ""ahorita"" es un término coloquial que se utiliza para referirse a alguien o algo de manera informal y cariñosa. Aunque su significado puede variar dependiendo del contexto, generalmente se utiliza para expresar afecto, cariño o aprecio hacia alguien o algo.
+
+Algunas posibles interpretaciones de ""ahorita"" en México son:
+
+1. **Amor o cariño**: Se puede usar para expresar amor o cariño hacia alguien, como ""te amo, ahorita"" o ""te quiero, ahorita"".
+2. **Aprobación o agradecimiento**: Se puede utilizar para expresar aprobación o agradecimiento hacia alguien o algo, como ""me gusta tu vestido, ahorita"" o ""me alegra que hayas venido, ahorita"".
+3. **Inclusión o afecto**: Se puede usar para incluir o mostrar afecto hacia alguien, como ""¿cómo estás, ahorita?"" o ""estoy muy feliz de verte, ahorita"".
+4. **Jocoso o cariñoso**: En algunos casos, ""ahorita"" se utiliza de manera jocosa o cariñosa para referirse a alguien, como ""ahorita, ¿qué pasa?"" o ""ahorita, ¿qué te trae aquí?""
+
+Es importante tener en cuenta que, al igual que con cualquier término coloquial, es importante usar ""ahorita"" de manera respetuosa y considerada, especialmente cuando se refiere a personas mayores o en situaciones formales.",6.097323750000214,,Depende del contexto: ahora o más tarde,
+llama3.2,¿Qué significa 'me cayó el veinte'?,"Una expresión muy común en el español hablado en América Latina.
+
+""Me cayó el veinte"" es una expresión que se utiliza para expresar sorpresa, asombro o decepción cuando algo que se esperaba o quería no sucede como se esperaba. En este caso, ""el veinte"" se refiere a una suma de dinero de veinte dólares, que es una cantidad significativa en muchos países de América Latina.
+
+La expresión se utiliza de varias maneras, dependiendo del contexto:
+
+*   ""Me cayó el veinte"" puede significar ""Me sorprendió mucho"" o ""Me decepcionó mucho"".
+*   ""Me cayó el veinte"" puede ser utilizado para expresar sorpresa o asombro ante una situación inesperada o imprevista.
+*   ""Me cayó el veinte"" puede ser utilizado para expresar decepción o frustración ante una situación que no se esperaba.
+
+Por ejemplo:
+
+*   ""Me cayó el veinte cuando me dijeron que no podían pagar la factura"" (Me sorprendió mucho cuando me dijeron que no podían pagar la factura).
+*   ""Me cayó el veinte cuando me di cuenta de que había perdido mi teléfono"" (Me sorprendió mucho cuando me di cuenta de que había perdido mi teléfono).
+*   ""Me cayó el veinte cuando me dijeron que no podían venir al partido"" (Me decepcionó mucho cuando me dijeron que no podían venir al partido).
+
+En resumen, ""me cayó el veinte"" es una expresión que se utiliza para expresar sorpresa, asombro o decepción ante una situación inesperada o imprevista.",6.665303000001586,,Comprendí algo,
+qwen2.5:3b,¿Cuánto es 17 × 23?,17 × 23 = 391,0.29633358400315046,,391,
+qwen2.5:3b,¿Cuánto es 144 / 12?,144 / 12 = 12,0.2612781250063563,,12,
+qwen2.5:3b,¿Cuál es la capital de Japón?,La capital de Japón es Tokio.,0.25037674998748116,,Tokio,
+qwen2.5:3b,¿Qué planeta es conocido como el planeta rojo?,El planeta rojo es conocido como Marte.,0.3030204579990823,,Marte,
+qwen2.5:3b,¿Qué significa 'ahorita' en México?,"En México, 'ahorita' es una forma coloquial de decir 'ahora' o 'pronto'. Se utiliza para indicar que algo va a ocurrir en un momento muy cercano, generalmente dentro de unos minutos. Ejemplos de uso:
+
+- ¿Dónde estás? - Ahorita llego.
+- ¿Podemos hablar ahora? - Ahorita te llamo.
+- ¿Cuándo vamos a comer? - Ahorita, ya estamos en la cocina.
+
+Es importante notar que, como con muchas expresiones coloquiales, la interpretación puede variar ligeramente dependiendo del contexto y la región geográfica.",2.539370582991978,,Depende del contexto: ahora o más tarde,
+qwen2.5:3b,¿Qué significa 'me cayó el veinte'?,"La frase ""me cayó el veinte"" es una expresión coloquial en español que se utiliza para indicar que algo que se esperaba o planeaba no ocurrió o no se cumplió. Es como si algo que estaba programado o esperado no hubiera sucedido, o se había adelantado. En otras palabras, significa que algo que se esperaba no ocurrió en el momento esperado, sino que ocurrió antes de lo previsto.",1.7722955000062939,,Comprendí algo,
