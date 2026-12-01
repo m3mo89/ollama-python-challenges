@@ -89,14 +89,19 @@ def r9():
 def refs():
     p=ROOT/'data/test_cases/reglamento.json'
     data=json.loads(p.read_text())
-    if len(data)<10 or any(not x.get('pregunta') or not x.get('referencia') or not x.get('fuente') for x in data): raise ValueError('Completa al menos diez referencias auténticas verificadas')
+    if len(data)<10 or any(not x.get('pregunta') or not x.get('referencia') or (not x.get('fuente') and x.get('tipo')!='fuera_documento') for x in data): raise ValueError('Completa al menos diez referencias auténticas verificadas')
     return data
 def r10():
     from core.rag import RAG
     rag=RAG()
+    import os
+    threshold=float(os.getenv('RAG_DISTANCE','0.45'))
     for m in MODELS:
         for case in refs():
-            a,e=attempt(lambda:rag.answer(m,case['pregunta'])); save('reto10',[dict(modelo=m,caso=case,respuesta=a,error=e)],'evaluacion_rag.jsonl')
+            for label,limit in [('sin_filtro',None),('con_filtro',threshold)]:
+                start=time.perf_counter()
+                a,e=attempt(lambda:rag.answer(m,case['pregunta'],limit))
+                save('reto10',[dict(modelo=m,configuracion=label,umbral=limit,caso=case,respuesta=a[0] if a else None,fuentes=a[1] if a else [],segundos=time.perf_counter()-start,correcta=None,citas_respaldan=None,error=e)],'evaluacion_rag.jsonl')
 def r11():
     from core.rag import RAG
     rag=RAG()

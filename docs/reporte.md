@@ -73,16 +73,16 @@ Procedimiento y análisis: Revisar relevancia de top 3.
 Resultados: pendientes de ejecución local. Evidencia prevista: resultados/reto09/<run_id>/recuperacion.jsonl. Código: consultar tabla del README.
 
 ### Reto 10. RAG
-Objetivo y solución: Modelo configurable y filtro de distancia; implementación provisional.
+Objetivo y solución: Extensión del código docente: modelo configurable y filtro de distancia coseno; validación literal de citas.
 
-Procedimiento y análisis: Requiere código original y reglamento auténtico.
+Procedimiento y análisis: Se incorporaron los tres PDF proporcionados y se conserva el código original. Comparar ambos modelos con y sin filtro (60 solicitudes); umbral inicial 0.45 pendiente de calibración.
 
 Resultados: pendientes de ejecución local. Evidencia prevista: resultados/reto10/<run_id>/evaluacion_rag.jsonl. Código: consultar tabla del README.
 
 ### Reto 11. Juez
 Objetivo y solución: Evaluación cruzada y propia con escala 1–5.
 
-Procedimiento y análisis: Requiere 10 referencias verificadas.
+Procedimiento y análisis: Se incorporaron diez referencias contrastadas con las páginas de los PDF; evaluación cruzada y autoevaluación.
 
 Resultados: pendientes de ejecución local. Evidencia prevista: resultados/reto11/<run_id>/evaluaciones.jsonl. Código: consultar tabla del README.
 
@@ -97,7 +97,7 @@ Resultados: pendientes de ejecución local. Evidencia prevista: resultados/reto1
 Monolito modular con Ollama como proceso local y ChromaDB persistente. Diagramas en docs/arquitectura/diagramas.md.
 
 ## Discusión, limitaciones y conclusiones
-No hay mediciones LLM disponibles. La implementación no acredita todavía la rúbrica. Falta adaptar el RAG original, verificar citas semánticamente, completar referencias y ejecutar los modelos. Los tests deterministas no sustituyen una evaluación de punta a punta.
+No hay mediciones LLM disponibles. La implementación no acredita todavía la rúbrica. El RAG original se adaptó y las referencias se incorporaron. Falta verificar citas semánticamente en las respuestas generadas, calibrar el filtro y ejecutar los modelos. La vigencia externa de los documentos no se verificó. Los tests deterministas no sustituyen una evaluación de punta a punta.
 
 ## Referencias
 Enunciado original adjunto. https://github.com/ollama/ollama-python ; https://docs.ollama.com/api ; https://cookbook.chromadb.dev/core/collections/

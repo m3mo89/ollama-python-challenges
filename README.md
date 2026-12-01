@@ -41,13 +41,24 @@ Ejecutar desde la raíz. Los resultados se guardan en `resultados/retoNN/<run_id
 ## Ejecución de experimentos
 `python -m experimentos.run_all` ejecuta los retos no interactivos. R5 y R12 se demuestran manualmente. `python -m experimentos.analyze` genera resúmenes de los CSV y JSONL disponibles. Los errores no deben descartarse al calcular tasas de éxito. Para R5 prueba decir tu nombre, cambiar de modelo, preguntar el nombre y reiniciar. Para R12 usa `/modelo qwen2.5:3b`, `/reset`, `/salir`.
 
-## Dependencias pendientes (R10–R12)
-No se recibió el proyecto original `ollama-rag/rag_reglamento.py` ni el reglamento. `core/rag.py` es una alternativa provisional independiente, no una modificación acreditada del original. Coloca el PDF auténtico en `data/reglamento/`, completa `data/test_cases/reglamento.json` y revisa/adapta el proyecto original antes de presentar R10. Las primeras 10 referencias deben tener respuestas verificadas; agrega 2 preguntas multifuente y 3 no respondibles. Usa referencias explícitas para preguntas no respondibles. El umbral inicial `RAG_DISTANCE=0.45` es provisional: calibra con consultas independientes. La validación de citas verifica extractos literales, no implica que toda afirmación esté respaldada: revisa manualmente. Si un PDF carece de texto extraíble, necesitará OCR verificado. No publicar reglamentos restringidos o datos personales.
+## RAG actualizado (R10–R12)
+Se conserva el código docente en `original/demo_rag/`. Los tres PDF originales están en `data/reglamento/`; el índice antiguo se excluye para reconstruirlo con las dependencias locales. La extensión `core/rag.py` conserva la fragmentación de 1000 caracteres con solape 150, Nomic, ChromaDB con distancia coseno y K=5. Agrega modelo configurable y filtro de distancia, así como comprobación literal de citas. El mismo servicio se usa en R11 y R12.
+
+```bash
+python -m retos_intermedios.reto10_rag indexar
+python -m retos_intermedios.reto10_rag preguntar "Según el Reglamento de Posgrado, ¿cuál es la calificación mínima para aprobar?" --modelo llama3.2
+python -m retos_intermedios.reto10_rag preguntar "Según el Reglamento de Posgrado, ¿cuál es la calificación mínima para aprobar?" --modelo qwen2.5:3b
+python -m retos_intermedios.reto10_rag evaluar --umbral 0.45
+python -m retos_intermedios.reto11_juez
+python -m integrador.reto12_asistente
+```
+
+R10 compara ambos modelos con y sin filtro (60 consultas). Es un control del filtro en la versión modificada, no una medición íntegra del código original. `RAG_DISTANCE=0.45` es un umbral inicial no calibrado. Las 15 referencias están en `data/test_cases/reglamento.json` (10 directas, 2 combinadas y 3 controles fuera del dominio). Los jueces usan las primeras diez. Las páginas son físicas del PDF, desde 1. Verifica manualmente si las citas respaldan todas las afirmaciones y si los artículos atribuidos por el fragmentador son correctos; la coincidencia literal no garantiza respaldo semántico. No se comprobó vigencia normativa externa. No publiques documentos restringidos ni datos personales.
 
 ## Estructura
 - `core/`: servicios y funciones reutilizables.
 - `retos_basicos/`, `retos_intermedios/`, `integrador/`: puntos de entrada.
-- `data/`: datos sintéticos de prueba y documentos por añadir.
+- `data/`: datos sintéticos de prueba y documentos proporcionados.
 - `experimentos/`: ejecución, recopilación de entorno y análisis.
 - `tests/`: pruebas deterministas y de integración optativa.
 - `docs/`: enunciado, trazabilidad, reporte y diagramas.

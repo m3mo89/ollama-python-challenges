@@ -1,5 +1,5 @@
 # Trazabilidad y revisión de la rúbrica
-Estado: pendiente de ejecución con Ollama. Los 10 tests unitarios pasaron en el entorno de preparación; 2 tests de integración omitidos.
+Estado: pendiente de ejecución con Ollama. Los 15 tests unitarios pasaron en el entorno de preparación; 2 tests de integración omitidos.
 
 | Reto | Componente | Verificación | Rúbrica relacionada |
 |---|---|---|---|
@@ -12,7 +12,7 @@ Estado: pendiente de ejecución con Ollama. Los 10 tests unitarios pasaron en el
 | 7 | classifier | 20 mensajes x 2 por modo, matriz | enrutamiento |
 | 8 | tools | tests, trazas y errores | enrutamiento |
 | 9 | embeddings | test coseno y top 3 | comparación |
-| 10 | rag | pendiente de original y reglamento | citas |
+| 10 | rag | original y tres PDF incluidos; filtro, citas y evaluación pendientes de inferencia | citas |
 | 11 | challenges.r11 | 10 referencias reales, 40 juicios previstos | comparación |
 | 12 | integrador | pruebas manuales y JSONL | funcionamiento, citas, rutas |
 

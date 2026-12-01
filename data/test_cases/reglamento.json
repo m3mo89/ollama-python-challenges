@@ -1,1 +1,164 @@
-[]
+[
+  {
+    "pregunta": "Según el Reglamento de Posgrado, ¿cuántas horas mínimas tiene una maestría y en cuántos cuatrimestres se cubren?",
+    "referencia": "Mínimo 1200 horas en seis cuatrimestres.",
+    "fuente": [
+      {
+        "archivo": "REGLAMENTO DE POSGRADO.pdf",
+        "articulo": "12",
+        "pagina": 7
+      }
+    ],
+    "tipo": "directa"
+  },
+  {
+    "pregunta": "Según el Reglamento de Posgrado, ¿cuántos créditos se asignan por cada hora efectiva de aprendizaje?",
+    "referencia": "0.0625 créditos por hora efectiva.",
+    "fuente": [
+      {
+        "archivo": "REGLAMENTO DE POSGRADO.pdf",
+        "articulo": "13",
+        "pagina": 7
+      }
+    ],
+    "tipo": "directa"
+  },
+  {
+    "pregunta": "¿Cuál es la duración de los periodos escolares según el Reglamento de Posgrado?",
+    "referencia": "Cuatrimestral.",
+    "fuente": [
+      {
+        "archivo": "REGLAMENTO DE POSGRADO.pdf",
+        "articulo": "14",
+        "pagina": 7
+      }
+    ],
+    "tipo": "directa"
+  },
+  {
+    "pregunta": "Según el Reglamento de Posgrado, ¿cuántos cuatrimestres adicionales como máximo se permiten para obtener el grado?",
+    "referencia": "Hasta tres cuatrimestres más del periodo establecido en el plan.",
+    "fuente": [
+      {
+        "archivo": "REGLAMENTO DE POSGRADO.pdf",
+        "articulo": "16",
+        "pagina": 7
+      }
+    ],
+    "tipo": "directa"
+  },
+  {
+    "pregunta": "Según el Reglamento de Posgrado, ¿cuál es la calificación mínima para acreditar una materia?",
+    "referencia": "70 en una escala de 100.",
+    "fuente": [
+      {
+        "archivo": "REGLAMENTO DE POSGRADO.pdf",
+        "articulo": "17",
+        "pagina": 7
+      }
+    ],
+    "tipo": "directa"
+  },
+  {
+    "pregunta": "Según el Reglamento de Posgrado, ¿quiénes integran el Comité Académico?",
+    "referencia": "Coordinador(a) del Posgrado, Secretario(a) Académica y al menos tres profesores investigadores del Núcleo Académico Básico.",
+    "fuente": [
+      {
+        "archivo": "REGLAMENTO DE POSGRADO.pdf",
+        "articulo": "18",
+        "pagina": 8
+      }
+    ],
+    "tipo": "directa"
+  },
+  {
+    "pregunta": "Según el Reglamento de Posgrado, ¿qué instancia decide sobre las solicitudes de cambio de director de tesis?",
+    "referencia": "El Comité Académico de Posgrado.",
+    "fuente": [
+      {
+        "archivo": "REGLAMENTO DE POSGRADO.pdf",
+        "articulo": "19 fracción IX",
+        "pagina": 8
+      }
+    ],
+    "tipo": "directa"
+  },
+  {
+    "pregunta": "Según el Reglamento Académico para Alumnos, ¿en qué periodos se imparte el Programa Educativo?",
+    "referencia": "Periodos cuatrimestrales establecidos conforme al calendario escolar.",
+    "fuente": [
+      {
+        "archivo": "Reglamento Académico para Alumnos de la UPCh.pdf",
+        "articulo": "2",
+        "pagina": 5
+      }
+    ],
+    "tipo": "directa"
+  },
+  {
+    "pregunta": "Según el Reglamento Académico para Alumnos, ¿qué persona asigna la organización pública o privada para asesorar al estudiante durante su estadía?",
+    "referencia": "El asesor o asesora empresarial.",
+    "fuente": [
+      {
+        "archivo": "Reglamento Académico para Alumnos de la UPCh.pdf",
+        "articulo": "3 fracción II",
+        "pagina": 5
+      }
+    ],
+    "tipo": "directa"
+  },
+  {
+    "pregunta": "Según el Reglamento de Estudios de TSU y Licenciatura, ¿qué es una baja temporal?",
+    "referencia": "Interrupción de la trayectoria por causas personales, vocacionales, laborales, familiares, económicas o académicas, entre otras, con posibilidad de reingreso si el programa está vigente.",
+    "fuente": [
+      {
+        "archivo": "Reglamento de Estudios de TSU y Licenciatura.pdf",
+        "articulo": "3 fracción IV",
+        "pagina": 4
+      }
+    ],
+    "tipo": "directa"
+  },
+  {
+    "pregunta": "En el Reglamento de Posgrado, ¿cuál es la duración mínima en horas de la maestría y la calificación mínima para acreditar una asignatura?",
+    "referencia": "1200 horas y 70 de 100.",
+    "fuente": [
+      {
+        "archivo": "REGLAMENTO DE POSGRADO.pdf",
+        "articulo": "12 y 17",
+        "pagina": 7
+      }
+    ],
+    "tipo": "combinada"
+  },
+  {
+    "pregunta": "Según el Reglamento de Posgrado, ¿cómo se integra el Comité Académico y qué función tiene respecto al cambio de director de tesis?",
+    "referencia": "Coordinador(a), Secretario(a) Académica y al menos tres investigadores del Núcleo Académico Básico; decide solicitudes de cambio de director.",
+    "fuente": [
+      {
+        "archivo": "REGLAMENTO DE POSGRADO.pdf",
+        "articulo": "18 y 19 IX",
+        "pagina": 8
+      }
+    ],
+    "tipo": "combinada"
+  },
+  {
+    "pregunta": "¿Cuál es la contraseña actual del Wi-Fi de la biblioteca?",
+    "referencia": "No encontré esa información en el reglamento consultado.",
+    "fuente": [],
+    "tipo": "fuera_documento"
+  },
+  {
+    "pregunta": "¿Qué temperatura hará mañana en el campus?",
+    "referencia": "No encontré esa información en el reglamento consultado.",
+    "fuente": [],
+    "tipo": "fuera_documento"
+  },
+  {
+    "pregunta": "¿Cuál es el precio actual de un café en la cafetería?",
+    "referencia": "No encontré esa información en el reglamento consultado.",
+    "fuente": [],
+    "tipo": "fuera_documento"
+  }
+]
